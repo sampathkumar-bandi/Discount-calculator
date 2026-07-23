@@ -1,0 +1,26 @@
+/* Style file intentionally minimal: most styles are inlined in index.html for the demo. */
+
+body { background: rgb(20, 40, 60); }
+
+img {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: -1;
+}
+
+/* You can move styles from index.html into this file if preferred. */
+ :root{font-family:Arial,Helvetica,sans-serif;color:#222}
+    body{display:flex;min-height:100vh;align-items:center;justify-content:center;background:#f6f8fb;margin:0}
+    .card{background:#fff;padding:24px;border-radius:10px;box-shadow:0 6px 18px rgba(20,30,60,0.08);width:min(420px, 90vw);max-width:90%;position:relative;z-index:1;box-sizing:border-box}
+    h1{font-size:20px;margin:0 0 12px}
+    label{display:block;font-size:13px;margin-top:10px;color:#444}
+    input[type="number"], input[type="text"]{width:100%;padding:10px 12px;margin-top:6px;border:1px solid #e0e6ef;border-radius:6px;font-size:14px;box-sizing:border-box}
+    .row{display:flex;gap:8px;margin-top:12px}
+    button{flex:1;padding:10px;border-radius:6px;border:0;background:#2563eb;color:#fff;font-weight:600;cursor:pointer}
+    button.secondary{background:#e6eefc;color:#274b9a}
+    #result{margin-top:16px;padding:12px;border-radius:8px;background:#f7fbff;border:1px solid #e5f0ff;font-size:14px}
+    .muted{color:#6b7280;font-size:13px}
